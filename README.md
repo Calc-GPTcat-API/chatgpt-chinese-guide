@@ -41,9 +41,9 @@
 
 | 平台 | 支持模型 | 免费额度 | 注册方式 | 稳定性 | 亮点 | 入口 |
 |------|---------|---------|---------|--------|------|------|
-| **ZEOGPT** | GPT-5、GPT-4o、Claude | ✅ 新用户赠送 | 邮箱 / 手机号 | ⭐⭐⭐⭐⭐ | 模型齐全，界面简洁，速度快 | [注册 →](https://www.zeogpt.com/register?ref=Ac3KbS3F) |
-| **GPTBuy** | GPT-5、GPT-4o | ✅ 充值灵活 | 邮箱 / 微信 | ⭐⭐⭐⭐⭐ | Plus 协助充值，微信/支付宝付款 | [充值 →](https://gptbuys.com/?ref=LIJUN) |
-| **ZeoAPI** | GPT-5、Claude、Gemini | ✅ 按量计费 | 邮箱 | ⭐⭐⭐⭐ | 开发者友好，多模型中转 API | [注册 →](https://www.zeoapi.com/register?aff=FM4J) |
+| **ZEOGPT** | GPT-5.5、Claude4.8 | ✅ 新用户赠送 | 邮箱 / 手机号 | ⭐⭐⭐⭐⭐ | 模型齐全，界面简洁，速度快 | [注册 →](https://www.zeogpt.com/register?ref=Ac3KbS3F) |
+| **GPTBuy** | chatGPT | ✅ 充值灵活 | 邮箱 / 微信 | ⭐⭐⭐⭐⭐ | Plus 协助充值，微信/支付宝付款 | [充值 →](https://gptbuys.com/?ref=LIJUN) |
+| **ZeoAPI** | GPT-5.5、Claude4.8、Gemini | ✅ 按量计费 | 邮箱 | ⭐⭐⭐⭐ | 开发者友好，多模型中转 API | [注册 →](https://www.zeoapi.com/register?aff=FM4J) |
 
 ---
 
@@ -53,7 +53,7 @@
 |--------|-------------|-----------|
 | 访问方式 | 需要翻墙 | 国内直连 |
 | 注册要求 | 海外手机号 + Gmail | 国内邮箱 / 手机号 |
-| 模型 | GPT-4o / GPT-5 | 同上（API 同源） |
+| 模型 | GPT-5.5  | 同上（API 同源） |
 | 支付 | 国际信用卡 $20/月 | 微信 / 支付宝 |
 | 数据互通 | 存 OpenAI 账户 | 存镜像站，不互通 |
 | 适合谁 | 有技术能力的用户 | 大多数国内用户 |
@@ -66,7 +66,7 @@
 
 1. 打开 [ZEOGPT](https://www.zeogpt.com/register?ref=Ac3KbS3F)
 2. 用邮箱或手机号注册（2 分钟）
-3. 选模型：GPT-4o / GPT-5
+3. 选模型：GPT5.5 / GPT-5.5thinking
 4. 开始对话
 
 ### 方式二：官网注册
@@ -82,7 +82,7 @@
 
 ## 5. ChatGPT Plus / 充值说明
 
-ChatGPT Plus 是 OpenAI 付费订阅，$20/月。解锁 GPT-5 完整权限、DALL-E 3 绘图、联网搜索、文件分析。
+ChatGPT Plus 是 OpenAI 付费订阅，$20/月。解锁 GPT-5.5 完整权限、DALL-E 3 绘图、联网搜索、文件分析。
 
 国内升级 Plus 两条路：
 
@@ -95,14 +95,14 @@ ChatGPT Plus 是 OpenAI 付费订阅，$20/月。解锁 GPT-5 完整权限、DAL
 
 ## 6. API 使用说明
 
-开发者想把 GPT-5 接到自己产品里（公众号机器人、客服、写作工具等），需要 API。
+开发者想把 GPT-5.5 接到自己产品里（公众号机器人、客服、写作工具等），需要 API。
 
 OpenAI 官方 API 问题：国内网络不通，计费要海外支付。
 
 替代方案：[ZeoAPI](https://www.zeoapi.com/register?aff=FM4J) 提供中转接口，兼容 OpenAI 格式。
 
 - 国内直连，按 token 计费
-- 支持 GPT-5、GPT-4o、Claude、Gemini 多模型
+- 支持 GPT-5.5、Claude、Gemini 多模型
 - 接入方式：把 base URL 从 `api.openai.com` 换成 ZeoAPI 地址，其他代码不用改
 
 ---
@@ -121,21 +121,18 @@ OpenAI 官方 API 问题：国内网络不通，计费要海外支付。
 
 一样。调用的是同一个 OpenAI API，模型相同，输出相同。
 
-**4. GPT-5 和 GPT-4o 差在哪？**
+**4. GPT-5.5 和 GPT5.4差在哪？**
 
-GPT-5 推理更强，幻觉更少，多步骤任务表现好。日常问答 GPT-4o 够用，复杂分析和代码用 GPT-5。
+GPT-5.5 推理更强，幻觉更少，多步骤任务表现好。日常问答 GPT-5.4 够用，复杂分析和代码用 GPT-5.5。
 
-**5. 怎么验证用的是不是真 GPT-4o/GPT-5？**
 
-问"三人三天喝三桶水，九人九天喝几桶水"。GPT-3.5 答 27 桶（错），GPT-4o 以上答 9 桶（对）。
-
-**6. 官网和镜像站数据互通吗？**
+**5. 官网和镜像站数据互通吗？**
 
 不互通。各自独立存储，对话记录不共享。
 
 ---
 
-## 8. 数据隐私与安全
+## 6. 数据隐私与安全
 
 - 不要在 AI 对话中输入密码、身份证号、银行卡信息
 - 重要内容本地备份，不依赖单一平台
@@ -147,6 +144,6 @@ GPT-5 推理更强，幻觉更少，多步骤任务表现好。日常问答 GPT-
 
 🌟 **快速入口汇总**
 
-- [ZEOGPT 注册体验](https://www.zeogpt.com/register?ref=Ac3KbS3F) — ChatGPT 中文版，GPT-5 直连
+- [ZEOGPT 注册体验](https://www.zeogpt.com/register?ref=Ac3KbS3F) — ChatGPT 中文版，GPT-5.5 直连
 - [GPTBuy 充值入口](https://gptbuys.com/?ref=LIJUN) — Plus 协助充值，微信/支付宝
 - [ZeoAPI 注册](https://www.zeoapi.com/register?aff=FM4J) — 开发者 API，多模型中转
